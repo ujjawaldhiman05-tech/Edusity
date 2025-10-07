@@ -4,3 +4,11 @@
 .liHover:hover {
   color: #0d6efd;
 }
+
+.initialbgNav {
+  background-color: transparent;
+  transition: all 0.5s ease-in-out;
+}
+.afterScroll {
+  background-color: rgba(0, 15, 152, 1) !important;
+}
