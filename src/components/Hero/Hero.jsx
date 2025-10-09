@@ -1,9 +1,11 @@
 import React from "react";
 import heroImage from "../../assets/hero.png";
 import { FaArrowRight } from "react-icons/fa6";
+import { Element } from "react-scroll";
 const Hero = () => {
   return (
-    <div
+    <Element
+      name="Home"
       className="w-100 min-vh-100 p-4 d-flex flex-column align-items-center justify-content-center"
       style={{
         background: `linear-gradient(rgba(8,0,58,0.6), rgba(8,0,58,0.6)),url(${heroImage})`,
@@ -24,7 +26,7 @@ const Hero = () => {
           Explore More &nbsp; <FaArrowRight />
         </button>
       </div>
-    </div>
+    </Element>
   );
 };
 

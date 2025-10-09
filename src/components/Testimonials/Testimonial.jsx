@@ -9,6 +9,7 @@ import testiThree from "../../assets/user-3.png";
 import testiFour from "../../assets/user-4.png";
 import Title from "../Title";
 import { useEffect } from "react";
+import { Element } from "react-scroll";
 
 const testimonials = [
   {
@@ -49,7 +50,8 @@ const TestimonialsSwiper = () => {
     });
   });
   return (
-    <div
+    <Element
+      name="Testimonials"
       className="d-flex flex-column align-items-center justify-content-center position-relative commonPadding"
       style={{ margin: "80px auto" }}
     >
@@ -141,7 +143,7 @@ const TestimonialsSwiper = () => {
   `}</style>
         </Swiper>
       </div>
-    </div>
+    </Element>
   );
 };
 

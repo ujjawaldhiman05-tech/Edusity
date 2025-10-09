@@ -1,18 +1,18 @@
-// Footer.jsx
 import React from "react";
 import style from "./Footer.module.css";
 import logo from "../../assets/logo.png";
-import msg from "../../assets/mail-icon.png";
+import { Link } from "react-scroll";
 import { BiLogoFacebookCircle } from "react-icons/bi";
 import { IoLogoInstagram } from "react-icons/io";
 import { BiLogoLinkedin } from "react-icons/bi";
 import { BiLogoTwitter } from "react-icons/bi";
+import { MdEmail } from "react-icons/md";
+import { MdLocalPhone } from "react-icons/md";
+import { FaLocationDot } from "react-icons/fa6";
 
-import location from "../../assets/location-icon.png";
-import phone from "../../assets/phone-icon.png";
+const footerMenu = ["Home", "Program", "About us", "Campus", "Testimonials"];
 
 const Footer = () => {
-  console.log(style);
   return (
     <footer
       className="text-light pt-5 pb-3 mt-5 commonPadding"
@@ -65,71 +65,49 @@ const Footer = () => {
               Quick Links
             </h5>
             <ul className="list-unstyled mx-auto" style={{ width: "24%" }}>
-              <li>
-                <a
-                  href="#home"
-                  className={`text-white text-decoration-none d-block mb-3 ${style.onHover}`}
-                >
-                  Home
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#about"
-                  className={`text-white text-decoration-none d-block mb-3 ${style.onHover}`}
-                >
-                  Program
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#courses"
-                  className={`text-white text-decoration-none d-block mb-3 ${style.onHover}`}
-                >
-                  About us
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#contact"
-                  className={`text-white text-decoration-none d-block mb-3 ${style.onHover}`}
-                >
-                  Campus
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#contact"
-                  className={`text-white text-decoration-none d-block mb-3 ${style.onHover}`}
-                >
-                  Testimonials
-                </a>
-              </li>
+              {footerMenu.map((element, index) => {
+                return (
+                  <li
+                    key={index}
+                    className={`text-white  mb-2 ${style.onHover}`}
+                  >
+                    <Link to={element} offset={0} duration={1000}>
+                      {element}
+                    </Link>
+                  </li>
+                );
+              })}
             </ul>
           </div>
 
-          {/* ===== Column 3 ===== */}
           <div className="col-md-4">
-            <h5 className="fw-bold mb-3" style={{ color: "#0d6efd" }}>
+            <h5 className="fw-bold mb-4" style={{ color: "#0d6efd" }}>
               Stay Connected
             </h5>
 
-            <div>
-              <div className="d-flex align-items-center gap-2 my-3">
-                <img src={msg} style={{ width: "18px" }} />
-                <p className="m-0"> ujjawaldhiman05@gmail.com</p>
-              </div>
-              <div className="d-flex align-items-center gap-2 my-3">
-                <img src={phone} style={{ width: "18px" }} />
-                <p className="m-0">+91 000000000</p>
-              </div>
-              <div className="d-flex align-items-center gap-2">
-                <img src={location} style={{ width: "18px" }} />
-                <p className="m-0">
-                  77 Massachusetts Ave, Cambridge <br /> MA 02139, United States
-                </p>
-              </div>
-            </div>
+            <ul className="p-0">
+              <li className={`${style.connectionHover} my-3`}>
+                <a href="mailto:ujjawaldhiman05@gmail.com">
+                  <MdEmail className="fs-5" /> &nbsp; ujjawaldhiman05@gmail.com
+                </a>
+              </li>
+
+              <li className={`${style.connectionHover} my-3`}>
+                <a href="tel:9068202527">
+                  <MdLocalPhone className="fs-5" />
+                  &nbsp; +91 9068202527
+                </a>
+              </li>
+
+              <li className={`${style.connectionHover}`}>
+                <a href="https://www.google.com/maps/place/Shivpuram/@29.8588886,77.859059,17z/data=!3m1!4b1!4m6!3m5!1s0x390eb3005ae2c175:0xf987e9538e1239c6!8m2!3d29.8588887!4d77.8639299!16s%2Fg%2F11v_2h9d3g?entry=ttu&g_ep=EgoyMDI1MTAwNy4wIKXMDSoASAFQAw%3D%3D">
+                  <FaLocationDot className="fs-5" />
+                  &nbsp; Azad Nagar, Paniyala Road
+                  <br />
+                  <span className="ps-4">Shivpuram Colony, Roorkee, India</span>
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
 
@@ -137,7 +115,10 @@ const Footer = () => {
 
         {/* ===== Bottom Row ===== */}
         <div className="text-center text-white">
-          © {new Date().getFullYear()} <span className=" fw-bold">EduSity</span>{" "}
+          © {new Date().getFullYear()}{" "}
+          <span className=" fw-bold" style={{ color: " #0d6efd " }}>
+            Edusity
+          </span>{" "}
           | Crafted with
         </div>
       </div>

@@ -1,10 +1,12 @@
 import React from "react";
 import aboutImage from "../../assets/about.png";
 import aboutPlay from "../../assets/play-icon.png";
+import { Element } from "react-scroll";
 
 const About = () => {
   return (
-    <div
+    <Element
+      name="About us"
       classsname="container"
       style={{ margin: "100px auto", paddingInline: "40px" }}
     >
@@ -49,7 +51,7 @@ const About = () => {
           </p>
         </div>
       </div>
-    </div>
+    </Element>
   );
 };
 

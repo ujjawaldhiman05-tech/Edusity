@@ -2,13 +2,21 @@ import React from "react";
 import style from "./Navbar.module.css";
 import logo from "../../assets/logo.png";
 import { useEffect } from "react";
+import {
+  Link,
+  Button,
+  Element,
+  Events,
+  animateScroll as scroll,
+  scrollSpy,
+  scroller,
+} from "react-scroll";
 
+const menu = ["Home", "Program", "About us", "Campus", "Testimonials"];
 const Navbar = () => {
   useEffect(() => {
     const a = document.querySelector("nav");
-    const b = document.querySelectorAll("nav > div ul li");
-    console.log(b);
-    console.log(style.afterScrollLiHover);
+    const b = document.querySelectorAll("nav > div ul li a");
     window.addEventListener("scroll", () => {
       if (window.scrollY > 50) {
         a.classList.add(style.afterScroll);
@@ -31,13 +39,30 @@ const Navbar = () => {
       <img src={logo} className={`${style["w-180"]}`} />
       <div className="d-flex gap-4">
         <ul className="d-flex gap-4 align-items-center m-0">
-          <li className={style.liHover}>Home</li>
-          <li className={style.liHover}>Program</li>
-          <li className={style.liHover}>About us</li>
-          <li className={style.liHover}>Campus</li>
-          <li className={style.liHover}>Testimonials</li>
+          {menu.map((element, index) => {
+            return (
+              <li key={index}>
+                <Link
+                  to={element}
+                  offset={-150}
+                  duration={2000}
+                  className={style.liHover}
+                >
+                  {element}
+                </Link>
+              </li>
+            );
+          })}
         </ul>
-        <button className="btn btn-light">Contact us</button>
+
+        <Link
+          to="Contact"
+          offset={-140}
+          duration={500}
+          className="btn btn-light"
+        >
+          Contact us
+        </Link>
       </div>
     </nav>
   );

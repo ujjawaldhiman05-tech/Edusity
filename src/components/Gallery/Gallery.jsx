@@ -6,12 +6,17 @@ import imageFour from "../../assets/gallery-4.png";
 import Title from "../Title";
 import styles from "./gallery.module.css";
 import { FaArrowRight } from "react-icons/fa6";
+import { Element } from "react-scroll";
 
 const images = [imageOne, imageTwo, imageThree, imageFour];
 
 const Gallery = () => {
   return (
-    <div className="d-flex flex-column justify-content-center align-items-center ">
+    <Element
+      name="Campus"
+      className="d-flex flex-column justify-content-center align-items-center "
+      style={{ margin: "100px auto" }}
+    >
       <Title heading="Gallery" subHeading="Campus Images" />
       <div
         className="d-flex justify-content-between align-items-center commonPadding"
@@ -35,7 +40,7 @@ const Gallery = () => {
       <button className="btn btn-primary">
         Explore More &nbsp; <FaArrowRight />
       </button>
-    </div>
+    </Element>
   );
 };
 

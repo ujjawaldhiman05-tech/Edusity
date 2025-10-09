@@ -6,6 +6,7 @@ import mailIcon from "../../assets/msg-icon.png";
 import location from "../../assets/location-icon.png";
 import phone from "../../assets/phone-icon.png";
 import { FaArrowRight } from "react-icons/fa6";
+import { Element } from "react-scroll";
 
 const Contact = () => {
   const [result, setResult] = React.useState("");
@@ -33,7 +34,8 @@ const Contact = () => {
     }
   };
   return (
-    <div
+    <Element
+      name="Contact"
       className="d-flex flex-column align-items-center justify-content-center commonPadding "
       style={{ margin: "80px auto" }}
     >
@@ -71,28 +73,31 @@ const Contact = () => {
           </div>
           <div className="col-6 ">
             <form onSubmit={onSubmit} className="d-flex flex-column gap-1">
-              <label for="name">Your Name</label>
+              <label htmlFor="name">Your Name</label>
 
               <input
                 type="text"
                 id="name"
                 placeholder="Enter your name "
                 className="py-2 px-2 mb-2 rounded-1 border-0 inputBg"
+                required
               />
-              <label for="phone">Phone Number</label>
+              <label htmlFor="phone">Phone Number</label>
 
               <input
                 type="phone"
                 id="phone"
                 placeholder="Enter your mobile number"
                 className="py-2 px-2 mb-2 rounded-1 border-0 inputBg"
+                required
               />
-              <label for="message">Write your message here</label>
+              <label htmlFor="message">Write your message here</label>
               <textarea
                 id="message"
                 placeholder="Enter your message"
                 className="p-2 mb-3 rounded-1 border-0 inputBg"
                 rows={4}
+                required
               ></textarea>
               <button className="btn btn-primary align-self-start ">
                 Submit Now &nbsp; <FaArrowRight />
@@ -102,7 +107,7 @@ const Contact = () => {
           </div>
         </div>
       </div>
-    </div>
+    </Element>
   );
 };
 
