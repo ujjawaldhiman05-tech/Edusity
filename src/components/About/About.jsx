@@ -5,7 +5,7 @@ import aboutPlay from "../../assets/play-icon.png";
 const About = () => {
   return (
     <div
-      classsName="container"
+      classsname="container"
       style={{ margin: "100px auto", paddingInline: "40px" }}
     >
       <div className="row align-items-center justify-content-center commonPadding  w-100 gap-2">
@@ -18,7 +18,10 @@ const About = () => {
           />
         </div>
         <div className="col-6">
-          <p className="fw-bold" style={{ color: "rgba(0,15,152,1)" }}>
+          <p
+            className="fw-bold text-uppercase"
+            style={{ color: "rgba(0,15,152,1)" }}
+          >
             About University
           </p>
           <h2 className="fw-bold">

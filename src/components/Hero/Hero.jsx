@@ -2,7 +2,6 @@ import React from "react";
 import heroImage from "../../assets/hero.png";
 import { FaArrowRight } from "react-icons/fa6";
 const Hero = () => {
-  console.log(heroImage);
   return (
     <div
       className="w-100 min-vh-100 p-4 d-flex flex-column align-items-center justify-content-center"
@@ -21,7 +20,7 @@ const Hero = () => {
           skills, and experience needed to excel in the dynamic world of
           education.
         </p>
-        <button className="btn btn-primary">
+        <button className="btn btn-light">
           Explore More &nbsp; <FaArrowRight />
         </button>
       </div>
