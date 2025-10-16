@@ -4,7 +4,7 @@ import imageTwo from "../../assets/gallery-2.png";
 import imageThree from "../../assets/gallery-3.png";
 import imageFour from "../../assets/gallery-4.png";
 import Title from "../Title";
-import styles from "./gallery.module.css";
+import style from "./gallery.module.css";
 import { FaArrowRight } from "react-icons/fa6";
 import { Element } from "react-scroll";
 
@@ -14,19 +14,18 @@ const Gallery = () => {
   return (
     <Element
       name="Campus"
-      className="d-flex flex-column justify-content-center align-items-center "
-      style={{ margin: "100px auto" }}
+      className={`d-flex flex-column justify-content-center align-items-center commonPadding ${style.galleryMainDiv}`}
     >
       <Title heading="Gallery" subHeading="Campus Images" />
       <div
-        className="d-flex justify-content-between align-items-center commonPadding"
+        className={`d-flex justify-content-between align-items-center  ${style.galleryImagesMainDiv}`}
         style={{ width: "90%", margin: "40px auto" }}
       >
         {images.map((element) => {
           return (
             <div
               key={element}
-              className={`${styles.galleryImageWidth} rounded-3`}
+              className={`${style.galleryImageDivWidth} rounded-3`}
             >
               <img
                 src={element}

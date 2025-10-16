@@ -17,6 +17,12 @@ a {
   color: inherit;
 }
 .commonPadding {
-  padding-left: 10% !important;
-  padding-right: 10% !important;
+  padding-left: 3% !important;
+  padding-right: 3% !important;
+}
+@media (min-width: 992px) {
+  .commonPadding {
+    padding-left: 10% !important;
+    padding-right: 10% !important;
+  }
 }

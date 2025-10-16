@@ -2,31 +2,33 @@ import React from "react";
 import aboutImage from "../../assets/about.png";
 import aboutPlay from "../../assets/play-icon.png";
 import { Element } from "react-scroll";
+import style from "./About.module.css";
 
 const About = () => {
   return (
     <Element
       name="About us"
-      classsname="container"
-      style={{ margin: "100px auto", paddingInline: "40px" }}
+      className={`container-fluid px-3 px-md-5 commonPadding ${style.mainDivAbout}`}
     >
-      <div className="row align-items-center justify-content-center commonPadding  w-100 gap-2">
-        <div className="col-5 position-relative">
-          <img src={aboutImage} className="w-100 rounded-3" />
+      <div className="row gap-2 align-items-center justify-content-center p-3 ">
+        <div className=" col-12 col-md-5 order-2 order-md-1 position-relative">
+          <div className={style.divImageAbout}>
+            <img src={aboutImage} className="w-100 rounded-3" />
+          </div>
           <img
             src={aboutPlay}
             className="position-absolute top-50 start-50 translate-middle"
             style={{ width: "60px" }}
           />
         </div>
-        <div className="col-6">
+        <div className="col-12 col-md-6  order-1 order-md-2">
           <p
-            className="fw-bold text-uppercase"
+            className="fw-bold text-uppercase text-center text-md-start"
             style={{ color: "rgba(0,15,152,1)" }}
           >
             About University
           </p>
-          <h2 className="fw-bold">
+          <h2 className="fw-bold text-center text-md-start">
             Nurturing Tomorrow's <br />
             Leaders Today
           </h2>

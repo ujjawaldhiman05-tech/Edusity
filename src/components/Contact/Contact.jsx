@@ -36,13 +36,12 @@ const Contact = () => {
   return (
     <Element
       name="Contact"
-      className="d-flex flex-column align-items-center justify-content-center commonPadding "
-      style={{ margin: "80px auto" }}
+      className="d-flex flex-column align-items-center justify-content-center commonPadding contactMainDiv "
     >
       <Title heading="Contact us" subHeading="Get In Touch" />
-      <div className="container-fluid contactContainer my-5 ">
+      <div className="container-fluid contactContainer my-3 my-md-5  ">
         <div className="row">
-          <div className="col-6">
+          <div className="col-12 col-md-6 mb-4 mb-md-5 p-0">
             <h3 className="fw-bold">
               Send us a message &nbsp;
               <img
@@ -71,7 +70,7 @@ const Contact = () => {
               </p>
             </div>
           </div>
-          <div className="col-6 ">
+          <div className="col-12 col-md-6 p-0  ">
             <form onSubmit={onSubmit} className="d-flex flex-column gap-1">
               <label htmlFor="name">Your Name</label>
 

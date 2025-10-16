@@ -21,7 +21,7 @@ const Footer = () => {
       <div className="container">
         <div className="row gy-4">
           {/* ===== Column 1 ===== */}
-          <div className="col-md-4">
+          <div className="col-12 col-md-4">
             <img src={logo} style={{ width: "180px" }} className="mb-3" />
             <p className="text-white">
               EduSity empowers learners with modern education, real-world
@@ -57,21 +57,21 @@ const Footer = () => {
           </div>
 
           {/* ===== Column 2 ===== */}
-          <div className="col-md-4">
+          <div className=" col-12 col-md-4">
             <h5
-              className="fw-bold text-center mb-4"
+              className="fw-bold text-md-center  mb-4"
               style={{ color: "#0d6efd" }}
             >
               Quick Links
             </h5>
-            <ul className="list-unstyled mx-auto" style={{ width: "24%" }}>
+            <ul className="list-unstyled mx-md-auto " style={{ width: "24%" }}>
               {footerMenu.map((element, index) => {
                 return (
                   <li
                     key={index}
                     className={`text-white  mb-2 ${style.onHover}`}
                   >
-                    <Link to={element} offset={0} duration={1000}>
+                    <Link to={element} offset={-150} duration={1000}>
                       {element}
                     </Link>
                   </li>
@@ -80,7 +80,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          <div className="col-md-4">
+          <div className="col-12 col-md-4">
             <h5 className="fw-bold mb-4" style={{ color: "#0d6efd" }}>
               Stay Connected
             </h5>

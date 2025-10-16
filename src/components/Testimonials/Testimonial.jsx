@@ -10,6 +10,7 @@ import testiFour from "../../assets/user-4.png";
 import Title from "../Title";
 import { useEffect } from "react";
 import { Element } from "react-scroll";
+import style from "./testimonial.module.css";
 
 const testimonials = [
   {
@@ -52,10 +53,9 @@ const TestimonialsSwiper = () => {
   return (
     <Element
       name="Testimonials"
-      className="d-flex flex-column align-items-center justify-content-center position-relative commonPadding"
-      style={{ margin: "80px auto" }}
+      className={`d-flex flex-column align-items-center justify-content-center position-relative commonPadding ${style.testimonialMainDiv}`}
     >
-      <div className=" py-5  " style={{ width: " 90%" }}>
+      <div className={`py-0 py-md-5 ${style.testimonialSubDiv}`}>
         <Title heading="Testimonials" subHeading="What Our Student Say" />
 
         <Swiper
@@ -78,7 +78,7 @@ const TestimonialsSwiper = () => {
         >
           {testimonials.map((t, i) => (
             <SwiperSlide key={i}>
-              <div className="card shadow-sm border-0 rounded-4 p-4  mx-2 ">
+              <div className="card shadow-sm border-0 rounded-4 p-3 p-md-4   mx-2 ">
                 <div className="d-flex gap-3 ">
                   <img
                     src={t.image}
@@ -108,10 +108,10 @@ const TestimonialsSwiper = () => {
 
           {/* Custom Prev/Next Buttons */}
           <div
-            className="swiper-button-prev-custom btn border-0 position-absolute  translate-middle-y"
+            className={`swiper-button-prev-custom btn border-0 position-absolute  translate-middle-y ${style.ArrowTestimonial}`}
             style={{
               zIndex: 2,
-              left: "10%",
+              left: "8%",
               top: "62%",
               backgroundColor: "#0d6efd",
             }}
@@ -119,10 +119,10 @@ const TestimonialsSwiper = () => {
             <FaChevronLeft style={{ color: "white" }} />
           </div>
           <div
-            className="swiper-button-next-custom btn border-0  position-absolute   translate-middle-y"
+            className={`swiper-button-next-custom btn border-0  position-absolute   translate-middle-y ${style.ArrowTestimonial}`}
             style={{
               zIndex: 2,
-              right: "10%",
+              right: "8%",
               top: "62%",
               backgroundColor: "#0d6efd",
             }}
@@ -132,8 +132,8 @@ const TestimonialsSwiper = () => {
           <style>{`
           .swiper{
           position:static;
-          padding: 50px 20px 10px;
-          width : 95%;
+          padding: 50px 0px;
+          width : 100%;
           transition : all 0.5s}
           
           .swiper-pagination{

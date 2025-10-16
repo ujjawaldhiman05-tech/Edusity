@@ -1,7 +1,16 @@
+.contactMainDiv {
+  margin: 100px auto;
+}
 .contactContainer {
   width: 90%;
 }
 .inputBg {
   background-color: #ebecfe;
   outline: none;
+}
+
+@media (max-width: 768px) {
+  .contactMainDiv {
+    margin: 50px auto;
+  }
 }

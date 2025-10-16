@@ -31,10 +31,10 @@ const programInfo = [
 ];
 const Program = () => {
   return (
-    <Element name="Program" style={{ margin: "100px auto" }}>
+    <Element name="Program" className={`commonPadding ${style.mainDivProgram}`}>
       <Title heading=" Our Program" subHeading="What We Offer" />
       <div
-        className="d-flex align-items-center justify-content-between commonPadding "
+        className={`d-flex align-items-center justify-content-between  ${style.subDivProgram} `}
         style={{ margin: "40px auto", width: "90%" }}
       >
         {programInfo.map((element) => {

@@ -1,0 +1,25 @@
+.heroH1 {
+  font-size: 56px;
+}
+.heroSubDiv {
+  width: 56%;
+}
+@media (max-width: 768px) {
+  .heroMainDiv {
+    min-height: auto !important;
+    margin-top: 60px;
+    padding-block: 70px !important;
+  }
+  .heroMainDiv .heroSubDiv {
+    /* padding-block: 40px; */
+    width: 100%;
+  }
+  .heroH1 {
+    font-size: 26px;
+    line-height: 1.5;
+  }
+  .heroSubDiv .heroP {
+    padding: 0px 19px !important;
+    font-size: 14px;
+  }
+}

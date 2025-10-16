@@ -1,1 +1,13 @@
+.mainDivAbout {
+  margin: 100px auto;
+}
 
+@media (max-width: 768px) {
+  .mainDivAbout {
+    margin: 50px auto;
+  }
+  .divImageAbout {
+    width: 100%;
+    margin: auto;
+  }
+}

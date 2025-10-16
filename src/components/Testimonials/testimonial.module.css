@@ -1,0 +1,16 @@
+.testimonialMainDiv {
+  margin: 100px auto;
+}
+.testimonialSubDiv {
+  width: 90%;
+}
+
+@media (max-width: 768px) {
+  .testimonialMainDiv {
+    margin: 50px auto;
+  }
+
+  .ArrowTestimonial {
+    top: 96% !important;
+  }
+}

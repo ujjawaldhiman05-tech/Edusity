@@ -1,11 +1,32 @@
-.galleryImageWidth {
+.galleryMainDiv {
+  margin: 100px auto;
+}
+.galleryImageDivWidth {
   width: 23%;
   overflow: hidden;
 }
-.galleryImageWidth img {
+.galleryImageDivWidth img {
   transform: scale(1);
   transition: transform 0.5s ease;
 }
-.galleryImageWidth:hover img {
+.galleryImageDivWidth:hover img {
   transform: scale(1.07);
+}
+
+@media (max-width: 768px) {
+  .galleryMainDiv {
+    margin: 50px auto;
+  }
+  .galleryMainDiv {
+    margin: 50px auto;
+  }
+  .galleryImagesMainDiv {
+    overflow: auto;
+    gap: 10px;
+    padding-bottom: 20px;
+  }
+  .galleryImagesMainDiv div {
+    flex-shrink: 0;
+    width: 100% !important;
+  }
 }
